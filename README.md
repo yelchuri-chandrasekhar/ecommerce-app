@@ -1,41 +1,25 @@
-# 🛒 ShopEasy - E-Commerce App
+# 🛒 ShopEasy — E-Commerce App
 
-A responsive E-Commerce Product Listing Application built with React.js and Redux.
-
-## 🚀 Live Features
-- ✅ Product listing fetched from REST API
-- ✅ Search products by name
-- ✅ Filter products by category
-- ✅ Add to cart with confirmation
-- ✅ Cart with quantity and total price
-- ✅ Remove items from cart
-- ✅ Clear cart functionality
-- ✅ Checkout with order confirmation
-- ✅ Responsive UI with Bootstrap
+A responsive E-Commerce application built as part of my Full Stack Developer portfolio.
 
 ## 🛠️ Tech Stack
-- React.js
-- Redux Toolkit
-- Axios (REST API integration)
-- FakeStore API
-- Bootstrap 5
-- JavaScript (ES6+)
-- HTML5 & CSS3
+- **Frontend:** React.js, Redux, JavaScript (ES6+), Bootstrap
+- **API:** Fake Store REST API
+- **State Management:** Redux (cart management)
+- **Tools:** Axios, Git, GitHub
 
-## 📦 Installation & Setup
+## ✨ Features
+- Product listing with search and category filter
+- Cart management with Redux state
+- Checkout flow
+- Fully responsive UI
 
-```bash
-# Clone the repository
-git clone https://github.com/yelchuri-chandrasekhar/ecommerce-app.git
-
-# Go into the project folder
+## 🚀 Getting Started
+git clone https://github.com/yelchuri-chandrasekhar/ecommerce-app
 cd ecommerce-app
-
-# Install dependencies
 npm install
-
-# Start the app
 npm start
-```
 
-## 📸 Project Structure
+## 👨‍💻 About Me
+Full Stack Developer | Java · Spring Boot · React.js · AWS
+[LinkedIn](https://www.linkedin.com/in/chandrasekhar-yelchuri)
